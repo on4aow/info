@@ -11,9 +11,7 @@ Elke **woensdag avond om 19h45** is er een [vriendenronde](/vriendenronde) op VH
 **Clubfrequentie:** VHF 145.450 UHF 433.450
 **Repeater:** [ON0ORA](https://on0ora.be) 438.800 Shift: -7.6MHz Tone: 131.8 (locatie = Terspelt / Merchtem)
 
-Wil je op de hoogte blijven? Schrijf je dan in op onze mailinglijst. [mailinglist](https://listmonk.on4aow.club/subscription/form)
-
-Mailinglijst leden: [ledenlijst](https://stats.sender.net/forms/b66B0R/view).
+Wil je op de hoogte blijven? Schrijf je dan in op onze mailinglijst. [mailinglijst](https://stats.sender.net/forms/b66B0R/view).
 
 Bestuur:
 - CM – Voorzitter: ON6JR Johnny
